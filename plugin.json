@@ -1,0 +1,17 @@
+{
+  "name": "api-grpc-protobuf-microservices",
+  "displayName": "High-Throughput gRPC Services and Protobuf Versioning (Microservices gRPC Thông lượng Cao và Quản lý Phiên bản Protobuf)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-grpc-protobuf-microservices",
+  "homepage": "https://github.com/vbc-official",
+  "description": "High-Throughput gRPC Services and Protobuf Versioning | Microservices gRPC Thông lượng Cao và Quản lý Phiên bản Protobuf - Kiến trúc microservices gRPC độ trễ thấp bằng Protocol",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-grpc-protobuf-microservices (Microservices gRPC Thông lượng Cao và Quản lý Phiên bản Protobuf) to my current task",
+    "Validate inputs and checklist for api-grpc-protobuf-microservices"
+  ]
+}
